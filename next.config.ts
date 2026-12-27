@@ -4,6 +4,7 @@ import { flattenRedirects, redirectGroups } from './lib/redirects'
 const nextConfig: NextConfig = {
   agentRules: false,
   experimental: {
+    agentUpgrade: 'security',
     globalNotFound: true,
   },
   async redirects() {
